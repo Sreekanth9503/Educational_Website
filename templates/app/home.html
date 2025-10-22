@@ -1,0 +1,56 @@
+{% extends "app/base.html" %}
+{% load static %}
+
+{% block body_block %}
+    <div class="banner">
+        <img src="{% static 'images/home.jpeg' %}" alt="banner" >
+    </div>
+    <marquee  class="mar" >******* ADMISSIONS ARE OPEN......!!!!  ******** </marquee>
+    <h1 class="ab">Welcome to ABC School</h1>
+    <p align:"center"><b>
+       ABC School is a place where learning comes alive. We are committed to providing a safe, nurturing, and academically challenging environment where students can grow intellectually, socially, and emotionally. Our dedicated faculty, innovative teaching methods, and modern facilities empower every student to discover their potential and pursue excellence. At ABC School, we not only focus on academics but also emphasize moral values, creativity, and extracurricular activities to shape well-rounded individuals. Join us and become a part of a thriving community that prepares children for a successful future.
+    </b></p>
+
+    <h1 class="ab">WHY CHOOSE US ?</h1>
+
+    <div class="box">
+        <div class="card">
+            <img src="{% static 'images/img3.jpeg' %}" alt=" image">
+            <p>Welcome to ABC School, where we cultivate...</p>
+            <button><a href="{% url 'contact' %}">Register</a></button>
+        </div>
+        <div class="card">
+            <img src="{% static 'images/img2.jpg' %}" alt=" image">
+            <p>Welcome to ABC School, where we cultivate...</p>
+            <button><a href="{% url 'contact' %}">Register</a></button>
+        </div>
+        <div class="card">
+            <img src="{% static 'images/img3.jpeg' %}" alt=" image">
+            <p>Welcome to ABC School, where we cultivate...</p>
+            <button><a href="{% url 'contact' %}">Register</a></button>
+        </div>
+        <div class="card">
+            <img src="{% static 'images/img2.jpg' %}" alt=" image">
+            <p>Welcome to ABC School, where we cultivate...</p>
+            <button><a href="{% url 'contact' %}">Register</a></button>
+        </div>
+</div>
+
+    <div  class="ac">
+        <h2 class="ab">Still hunting for the School ?</h2>
+        <p align:"center"><b>
+       ABC School is a place where learning comes alive. We are committed to providing a safe, nurturing, and academically challenging environment where students can grow intellectually, socially, and emotionally. Our dedicated faculty, innovative teaching methods, and modern facilities empower every student to discover their potential and pursue excellence. At ABC School, we not only focus on academics but also emphasize moral values, creativity, and extracurricular activities to shape well-rounded individuals. Join us and become a part of a thriving community that prepares children for a successful future.
+      </b></p>
+
+        <button><a href="{% url 'contact' %}"> Register</a></button>
+    </div>
+
+    <h1 class="ab">Parent Feedbacks</h1>
+
+    <div class="video">
+        <iframe width="24%" height="240" src="https://www.youtube.com/embed/CpD2VtPNIaY" allowfullscreen></iframe>
+        <iframe width="24%"height="240" src="https://www.youtube.com/embed/CpD2VtPNIaY" allowfullscreen></iframe>
+        <iframe width="24%" height="240" src="https://www.youtube.com/embed/aU063R-djH8" allowfullscreen></iframe>
+        <iframe width="24%" height="240" src="https://www.youtube.com/embed/CpD2VtPNIaY" allowfullscreen></iframe>
+    </div>
+{% endblock %}

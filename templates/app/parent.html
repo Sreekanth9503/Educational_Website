@@ -1,0 +1,14 @@
+{% extends 'app/base.html' %}
+{% load static %}
+
+{% block body_block %}
+<h1 class="parent">Parent Registration Form</h1>
+<div class="form"> 
+  <form method="post">
+    {% csrf_token %}
+    <b>{{ f.as_p }}</b>
+    <button type="submit"  class="success">Submit</button>
+  </form>
+</div>
+{% endblock %}
+

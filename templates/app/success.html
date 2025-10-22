@@ -1,0 +1,8 @@
+{% extends 'app/base.html' %}
+{%load static%}
+{% block body_block %}
+  <div class="container">
+    <h2>Registration Successful!</h2>
+    <a href="{% url 'home' %}" class="btn btn-primary">Back to Home</a>
+  </div>
+{% endblock %}
